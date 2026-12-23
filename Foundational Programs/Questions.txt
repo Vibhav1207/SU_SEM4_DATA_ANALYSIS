@@ -1,0 +1,18 @@
+Question 1
+GCD of 2 numers using recursion
+
+Question 2
+Factorial using iterations and recursion
+
+Question 3
+Fibonacci series using iterations and recursion
+
+Question 4
+Linear search
+
+Question 5 
+Binary Search 
+
+Question 6
+Bubble Sort
+
